@@ -11,6 +11,7 @@ Clone the repository from GitHub, then open the project folder in VS Code:
 ```bash
 git clone https://github.com/hmidgg/2ndproject_angular.git
 cd 2ndproject_angular
+code .
 ```
 
 Install [Node.js and npm](https://nodejs.org/) and [Python](https://www.python.org/downloads/) first.
