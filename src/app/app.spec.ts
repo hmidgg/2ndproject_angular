@@ -11,7 +11,7 @@ describe('App', () => {
     }).compileComponents();
   });
 
-  it('shows the patient list and the short medical-use notice', async () => {
+  it('shows the patient list without the disclaimer or local-records notice', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     fixture.detectChanges();
@@ -19,7 +19,12 @@ describe('App', () => {
 
     expect(compiled.querySelector('h1')?.textContent).toContain('Patients');
     expect(compiled.textContent).toContain('No patient records yet');
-    expect(compiled.textContent).toContain('Educational demo. Not for medical decisions.');
+    expect(compiled.textContent).not.toContain('Educational demo.');
+    expect(compiled.textContent).not.toContain('Not for medical decisions.');
+    expect(compiled.textContent).not.toContain('Local records');
+    expect(compiled.textContent).not.toContain('Saved in this browser only.');
+    expect(compiled.querySelector('.notice-banner')).toBeNull();
+    expect(compiled.querySelector('.privacy-card')).toBeNull();
     expect(compiled.textContent).not.toContain('DEMO ENVIRONMENT');
   });
 

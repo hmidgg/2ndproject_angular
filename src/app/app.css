@@ -143,48 +143,6 @@
   margin-top: auto;
 }
 
-.privacy-card {
-  display: flex;
-  gap: 10px;
-  margin: 0 3px 18px;
-  padding: 12px 10px;
-  border: 1px solid #29364b;
-  border-radius: 9px;
-  background: #172338;
-}
-
-.privacy-icon {
-  display: grid;
-  width: 25px;
-  height: 25px;
-  flex: 0 0 auto;
-  place-items: center;
-  border-radius: 7px;
-  color: #8ca3ff;
-  background: #253450;
-}
-
-.privacy-icon svg {
-  width: 15px;
-  height: 15px;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.6;
-}
-
-.privacy-card strong {
-  color: #e7ecf6;
-  font-size: 10px;
-}
-
-.privacy-card p {
-  margin: 4px 0 0;
-  color: #8b99ae;
-  font-size: 9px;
-  line-height: 1.5;
-}
-
 .profile {
   display: flex;
   align-items: center;
@@ -927,43 +885,6 @@ h1 {
   line-height: 1.2;
 }
 
-.notice-banner {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  margin-bottom: 20px;
-  padding: 11px 13px;
-  border: 1px solid #f1e4c9;
-  border-radius: 8px;
-  background: #fffcf5;
-}
-
-.notice-icon {
-  display: grid;
-  width: 17px;
-  height: 17px;
-  flex: 0 0 auto;
-  place-items: center;
-  border: 1px solid #d6a64f;
-  border-radius: 50%;
-  color: #a87620;
-  font-family: Georgia, serif;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.notice-banner p {
-  flex: 1;
-  margin: 0;
-  color: #776a51;
-  font-size: 10px;
-  line-height: 1.55;
-}
-
-.notice-banner strong {
-  color: #6c552d;
-}
-
 .dashboard-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.91fr);
@@ -1608,10 +1529,6 @@ h1 {
 
   .analysis-patient-chip > span:last-child {
     display: none;
-  }
-
-  .notice-banner {
-    align-items: flex-start;
   }
 
   .panel {
